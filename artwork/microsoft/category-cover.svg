@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#061c2f"/>
+      <stop offset=".55" stop-color="#0d5874"/>
+      <stop offset="1" stop-color="#37b4b1"/>
+    </linearGradient>
+    <radialGradient id="glow" cx=".78" cy=".28" r=".72">
+      <stop offset="0" stop-color="#b9fff4" stop-opacity=".75"/>
+      <stop offset="1" stop-color="#b9fff4" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="1200" height="630" fill="url(#bg)"/>
+  <rect width="1200" height="630" fill="url(#glow)"/>
+  <g stroke="#b9fff4" stroke-opacity=".08" stroke-width="2">
+    <path d="M-30 590 560-20M180 700 820-20M500 700 1130 40M820 700 1270 250"/>
+  </g>
+  <g font-family="DejaVu Sans, sans-serif" fill="#fff">
+    <rect x="58" y="174" width="180" height="38" rx="19" fill="#b9fff4" fill-opacity=".2"/>
+    <text x="148" y="200" text-anchor="middle" font-size="18" font-weight="bold" letter-spacing="3">CATEGORÍA</text>
+    <text x="90" y="304" font-size="70" font-weight="bold">Microsoft</text>
+    <text x="90" y="356" font-size="27" fill="#d8ffff">Productividad y herramientas para el día a día</text>
+    <text x="90" y="452" font-size="20" font-weight="bold" letter-spacing="4" fill="#b9fff4">@COSITAS</text>
+  </g>
+  <g transform="translate(830 126) rotate(6)">
+    <rect width="286" height="332" rx="18" fill="#fff" opacity=".9"/>
+    <rect x="24" y="24" width="238" height="42" rx="8" fill="#0d5874" opacity=".8"/>
+    <g fill="#37b4b1" opacity=".7">
+      <rect x="24" y="92" width="50" height="50" rx="7"/><rect x="84" y="92" width="50" height="50" rx="7"/><rect x="144" y="92" width="50" height="50" rx="7"/><rect x="204" y="92" width="58" height="50" rx="7"/>
+      <rect x="24" y="154" width="50" height="50" rx="7"/><rect x="84" y="154" width="50" height="50" rx="7"/><rect x="144" y="154" width="50" height="50" rx="7"/><rect x="204" y="154" width="58" height="50" rx="7"/>
+    </g>
+    <g fill="#0d5874" opacity=".6"><rect x="24" y="236" width="160" height="12" rx="6"/><rect x="24" y="266" width="220" height="12" rx="6"/><rect x="24" y="296" width="120" height="12" rx="6"/></g>
+  </g>
+</svg>

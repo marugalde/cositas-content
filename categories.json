@@ -1,0 +1,42 @@
+[
+  {
+    "slug": "adobe",
+    "title": "Adobe",
+    "description": "Acrobat y Photoshop: instalación, configuración y uso paso a paso.",
+    "sidebarLabel": "Todas las guías de Adobe",
+    "image": "/images/guias/adobe/category.webp",
+    "imageAlt": "Ilustración abstracta de Adobe con capas y herramientas creativas.",
+    "socialTitle": "Guías de Adobe Acrobat y Photoshop",
+    "socialDescription": "Aprende a usar Adobe Acrobat y Photoshop con guías prácticas sobre documentos, herramientas creativas y ajustes esenciales, explicadas paso a paso."
+  },
+  {
+    "slug": "microsoft",
+    "title": "Microsoft",
+    "description": "Office y herramientas de productividad, explicadas paso a paso.",
+    "sidebarLabel": "Todas las guías de Microsoft",
+    "image": "/images/guias/microsoft/category.webp",
+    "imageAlt": "Ilustración abstracta de Microsoft con una cuadrícula de productividad.",
+    "socialTitle": "Guías de Microsoft Office",
+    "socialDescription": "Consulta guías paso a paso de Microsoft Office para conocer sus herramientas de productividad, configurar sus funciones y resolver tareas habituales."
+  },
+  {
+    "slug": "android",
+    "title": "Android",
+    "description": "Ajustes del sistema, solución de problemas y personalización.",
+    "sidebarLabel": "Todas las guías de Android",
+    "image": "/images/guias/android/category.webp",
+    "imageAlt": "Ilustración abstracta de Android con un teléfono y controles del sistema.",
+    "socialTitle": "Guías de Android: ajustes y soluciones",
+    "socialDescription": "Encuentra guías prácticas para configurar Android, personalizar la pantalla y resolver problemas comunes con los ajustes y funciones del sistema."
+  },
+  {
+    "slug": "video",
+    "title": "Vídeo",
+    "description": "Aprende a configurar plataformas de streaming, gestionar suscripciones y resolver problemas habituales en Netflix, Prime Video, Disney+ y otros servicios.",
+    "sidebarLabel": "Todas las guías de Vídeo",
+    "image": "/images/guias/video/category.webp",
+    "imageAlt": "Ilustración abstracta de streaming con un televisor y mando a distancia.",
+    "socialTitle": "Guías de streaming y plataformas de vídeo",
+    "socialDescription": "Aprende a configurar plataformas de streaming, gestionar suscripciones y resolver problemas habituales en Netflix, Prime Video, Disney+ y otros servicios."
+  }
+]

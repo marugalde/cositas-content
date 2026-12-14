@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#241703"/>
+      <stop offset=".55" stop-color="#76500a"/>
+      <stop offset="1" stop-color="#d3a82b"/>
+    </linearGradient>
+    <radialGradient id="glow" cx=".76" cy=".3" r=".7">
+      <stop offset="0" stop-color="#fff0a5" stop-opacity=".8"/>
+      <stop offset="1" stop-color="#fff0a5" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="1200" height="630" fill="url(#bg)"/>
+  <rect width="1200" height="630" fill="url(#glow)"/>
+  <g stroke="#fff0a5" stroke-opacity=".08" stroke-width="2">
+    <path d="M-30 590 560-20M180 700 820-20M500 700 1130 40M820 700 1270 250"/>
+  </g>
+  <g font-family="DejaVu Sans, sans-serif" fill="#fff">
+    <rect x="58" y="174" width="180" height="38" rx="19" fill="#fff0a5" fill-opacity=".2"/>
+    <text x="148" y="200" text-anchor="middle" font-size="18" font-weight="bold" letter-spacing="3">CATEGORÍA</text>
+    <text x="90" y="304" font-size="70" font-weight="bold">Android</text>
+    <text x="90" y="356" font-size="27" fill="#fff4c9">Ajustes, pantallas y soluciones prácticas</text>
+    <text x="90" y="452" font-size="20" font-weight="bold" letter-spacing="4" fill="#fff0a5">@COSITAS</text>
+  </g>
+  <g transform="translate(866 118) rotate(8)">
+    <rect width="202" height="366" rx="28" fill="#fff" opacity=".92"/>
+    <rect x="16" y="28" width="170" height="284" rx="14" fill="#fff0a5" opacity=".7"/>
+    <circle cx="101" cy="354" r="8" fill="#76500a" opacity=".7"/>
+    <circle cx="101" cy="116" r="48" fill="#d3a82b" opacity=".75"/>
+    <g stroke="#76500a" stroke-width="8" stroke-linecap="round" opacity=".75">
+      <path d="M101 42v-22M101 190v-22M27 116H5M197 116h-22M49 64 34 49M153 168l-15-15M153 64l15-15M49 168l-15 15"/>
+    </g>
+    <rect x="46" y="224" width="110" height="12" rx="6" fill="#76500a" opacity=".55"/>
+    <rect x="66" y="250" width="70" height="12" rx="6" fill="#76500a" opacity=".35"/>
+  </g>
+</svg>

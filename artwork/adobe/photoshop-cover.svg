@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0a0f2e"/>
+      <stop offset="0.55" stop-color="#1d2a68"/>
+      <stop offset="1" stop-color="#4b5bb5"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.82" cy="0.18" r="0.72">
+      <stop offset="0" stop-color="#c3ceff" stop-opacity="0.42"/>
+      <stop offset="1" stop-color="#c3ceff" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="page" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffffff" stop-opacity="0.94"/>
+      <stop offset="1" stop-color="#dbe3ff" stop-opacity="0.8"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1200" height="630" fill="url(#bg)"/>
+  <rect width="1200" height="630" fill="url(#glow)"/>
+
+  <g stroke="#dbe3ff" stroke-width="1" stroke-opacity="0.07">
+    <path d="M-160 690 L420 -60"/>
+    <path d="M-60 690 L520 -60"/>
+    <path d="M40 690 L620 -60"/>
+    <path d="M140 690 L720 -60"/>
+    <path d="M240 690 L820 -60"/>
+    <path d="M340 690 L920 -60"/>
+    <path d="M440 690 L1020 -60"/>
+    <path d="M540 690 L1120 -60"/>
+    <path d="M640 690 L1220 -60"/>
+  </g>
+
+  <g transform="translate(820 118) rotate(6)">
+    <rect x="22" y="-22" width="240" height="324" rx="18" fill="#ffffff" fill-opacity="0.16"/>
+    <rect x="11" y="-11" width="251" height="335" rx="18" fill="#ffffff" fill-opacity="0.28"/>
+    <rect width="262" height="346" rx="18" fill="url(#page)"/>
+
+    <rect x="26" y="26" width="210" height="132" rx="12" fill="#eef1ff"/>
+    <circle cx="196" cy="60" r="17" fill="#7d8fe8" fill-opacity="0.6"/>
+    <path d="M26 158 L82 82 L124 124 L160 92 L236 158 Z" fill="#243a8f" fill-opacity="0.55"/>
+
+    <g>
+      <rect x="26" y="176" width="210" height="38" rx="9" fill="#243a8f" fill-opacity="0.1"/>
+      <rect x="36" y="184" width="22" height="22" rx="5" fill="#243a8f" fill-opacity="0.35"/>
+      <rect x="68" y="188" width="92" height="7" rx="3.5" fill="#243a8f" fill-opacity="0.55"/>
+      <rect x="68" y="201" width="60" height="5" rx="2.5" fill="#243a8f" fill-opacity="0.28"/>
+      <circle cx="218" cy="195" r="7" fill="none" stroke="#243a8f" stroke-opacity="0.45" stroke-width="2"/>
+    </g>
+
+    <g>
+      <rect x="26" y="224" width="210" height="38" rx="9" fill="#243a8f" fill-opacity="0.1"/>
+      <rect x="36" y="232" width="22" height="22" rx="5" fill="#243a8f" fill-opacity="0.35"/>
+      <rect x="68" y="236" width="112" height="7" rx="3.5" fill="#243a8f" fill-opacity="0.55"/>
+      <rect x="68" y="249" width="48" height="5" rx="2.5" fill="#243a8f" fill-opacity="0.28"/>
+      <circle cx="218" cy="243" r="7" fill="none" stroke="#243a8f" stroke-opacity="0.45" stroke-width="2"/>
+    </g>
+
+    <g>
+      <rect x="26" y="272" width="210" height="38" rx="9" fill="#7d8fe8" fill-opacity="0.28"/>
+      <rect x="36" y="280" width="22" height="22" rx="5" fill="#243a8f" fill-opacity="0.45"/>
+      <rect x="68" y="284" width="78" height="7" rx="3.5" fill="#243a8f" fill-opacity="0.62"/>
+      <rect x="68" y="297" width="56" height="5" rx="2.5" fill="#243a8f" fill-opacity="0.32"/>
+      <circle cx="218" cy="291" r="7" fill="#243a8f" fill-opacity="0.45"/>
+    </g>
+
+    <text x="131" y="334" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="11" letter-spacing="2" fill="#243a8f" fill-opacity="0.55">CAPAS</text>
+  </g>
+
+  <g font-family="DejaVu Sans, sans-serif">
+    <rect x="90" y="188" width="128" height="38" rx="19" fill="#ffffff" fill-opacity="0.12" stroke="#ffffff" stroke-opacity="0.28"/>
+    <text x="154" y="214" text-anchor="middle" font-size="16" letter-spacing="3" fill="#dbe3ff">GUÍA</text>
+
+    <text x="90" y="304" font-size="60" font-weight="bold" fill="#ffffff">Adobe Photoshop</text>
+    <text x="90" y="356" font-size="26" fill="#dbe3ff" fill-opacity="0.92">Capas, máscaras y ajustes básicos</text>
+    <text x="90" y="452" font-size="19" letter-spacing="4" fill="#ffffff" fill-opacity="0.68">@COSITAS</text>
+  </g>
+</svg>

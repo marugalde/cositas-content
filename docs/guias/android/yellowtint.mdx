@@ -1,0 +1,145 @@
+---
+title: 'Corregir la pantalla amarilla de Android a las 22:00'
+description: 'Desactiva con ADB el horario oculto de la Luz nocturna que tiñe la pantalla de amarillo a una hora fija.'
+date: 2026-11-11
+cover: /images/guias/android/yellowtint.webp
+coverAlt: ''
+pagination: false
+---
+
+import { Steps } from '@astrojs/starlight/components'
+
+## Descripción del problema
+
+La pantalla del teléfono se vuelve amarilla automáticamente a las 22:00 todos los días, aunque:
+
+- Todos los ajustes de pantalla visibles (Luz nocturna, Confort visual, Modo lectura) están desactivados.
+- No hay programaciones configuradas en los menús de ajustes habituales.
+- No hay aplicaciones de terceros instaladas.
+
+**Diagnóstico:** se trata de un conflicto con una programación oculta del sistema. El servicio nativo Luz nocturna de Android se activa mediante una programación en segundo plano aunque el interruptor visible esté desactivado.
+
+## Requisitos previos
+
+<Steps>
+
+1. **Activa las opciones de desarrollador:** ve a **Ajustes → Acerca del teléfono** y pulsa **Número de compilación** siete veces.
+2. **Activa la depuración USB:** ve a **Ajustes → Sistema → Opciones de desarrollador** y activa **Depuración USB**.
+3. **Instala ADB:** descarga **Android SDK Platform Tools** (`developer.android.com/studio/releases/platform-tools`) y descomprímelo.
+4. **Conecta el teléfono por USB** y autoriza el aviso de depuración que aparece en la pantalla.
+
+</Steps>
+
+> **Seguridad:** desactiva la depuración USB cuando termines. Actívala solo en un equipo de confianza.
+
+## Procedimiento
+
+<Steps>
+
+1. **Verifica la conexión del dispositivo.**
+
+   Ejecuta:
+
+   ```bash
+   adb devices
+   ```
+
+   Deberías ver el número de serie del dispositivo con el estado `device`. Si aparece `unauthorized`, revisa la pantalla del teléfono y pulsa «Permitir».
+
+2. **Consulta los valores actuales (diagnóstico).**
+
+   Comprueba si la Luz nocturna está activada:
+
+   ```bash
+   adb shell settings get secure night_display_activated
+   ```
+
+   Comprueba el estado del modo automático:
+
+   ```bash
+   adb shell settings get secure night_display_auto_mode
+   ```
+
+   **Interpretación de la salida:**
+
+   | Comando                   | Valor | Significado                                       |
+   | ------------------------- | ----- | ------------------------------------------------- |
+   | `night_display_activated` | `0`   | La Luz nocturna está **desactivada**              |
+   | `night_display_activated` | `1`   | La Luz nocturna está **activada**                 |
+   | `night_display_auto_mode` | `0`   | Modo automático **desactivado** ✅                |
+   | `night_display_auto_mode` | `1`   | Modo automático **programación personalizada** ⚠️ |
+   | `night_display_auto_mode` | `2`   | Modo automático **de atardecer a amanecer** ⚠️    |
+
+   > ⚠️ **Si `night_display_auto_mode` devuelve `1` o `2`**, la programación oculta está activa y es la causa del tono amarillo a las 22:00.
+
+3. **Desactiva la programación automática oculta.**
+
+   ```bash
+   adb shell settings put secure night_display_auto_mode 0
+   ```
+
+4. **Fuerza la desactivación de la Luz nocturna.**
+
+   ```bash
+   adb shell settings put secure night_display_activated 0
+   ```
+
+5. **Verifica la corrección.**
+
+   Confirma que ambos valores devuelven `0`:
+
+   ```bash
+   adb shell settings get secure night_display_activated
+   adb shell settings get secure night_display_auto_mode
+   ```
+
+6. **Reinicia el teléfono (opcional pero recomendado).**
+
+   ```bash
+   adb reboot
+   ```
+
+   Espera hasta las 22:00 y confirma que la pantalla **no** se vuelve amarilla.
+
+</Steps>
+
+## Opcional: comandos de diagnóstico adicionales
+
+Comprueba la temperatura de color de la Luz nocturna:
+
+```bash
+adb shell settings get secure night_display_color_temperature
+```
+
+Comprueba la hora de inicio de la programación personalizada:
+
+```bash
+adb shell settings get secure night_display_custom_start_time
+```
+
+Comprueba la hora de fin de la programación personalizada:
+
+```bash
+adb shell settings get secure night_display_custom_end_time
+```
+
+## Solución de problemas
+
+| Problema                                            | Solución                                                                                                                                                                                                                       |
+| --------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
+| `adb: command not found`                            | ADB no está en el `PATH`. Usa la ruta completa al ejecutable `adb` o añade platform-tools al `PATH` del sistema.                                                                                                               |
+| `error: no devices/emulators found`                 | La depuración USB no está activada o el cable USB está defectuoso. Prueba otro cable o puerto.                                                                                                                                 |
+| `error: device unauthorized`                        | Revisa la pantalla del teléfono y pulsa «Permitir» en el aviso de depuración USB.                                                                                                                                              |
+| Los valores vuelven a `1` tras reiniciar            | Una aplicación o servicio del fabricante (por ejemplo, Eye Comfort Shield de Samsung o Modo lectura de Xiaomi) está sobrescribiendo el ajuste. Desactiva la programación de esa función en **Ajustes → Pantalla**.             |
+| La pantalla sigue amarilla después de la corrección | Puede ser un problema de hardware (degradación del subpíxel azul en pantallas OLED) o un protector de pantalla con filtro de luz azul. Haz una captura de pantalla: si la captura no es amarilla, el problema es del hardware. |
+
+## Resumen
+
+| Acción                             | Comando                                                   |
+| ---------------------------------- | --------------------------------------------------------- |
+| Consultar estado de activación     | `adb shell settings get secure night_display_activated`   |
+| Consultar modo automático          | `adb shell settings get secure night_display_auto_mode`   |
+| Desactivar programación automática | `adb shell settings put secure night_display_auto_mode 0` |
+| Desactivar Luz nocturna            | `adb shell settings put secure night_display_activated 0` |
+
+Esta solución ha demostrado ser eficaz en sistemas Android personalizados por fabricantes (MIUI, One UI, ColorOS) donde el interruptor visible no borra por completo la programación subyacente de la Luz nocturna de Android.

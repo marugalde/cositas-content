@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#241703" />
+      <stop offset="0.55" stop-color="#5f3f07" />
+      <stop offset="1" stop-color="#c89b22" />
+    </linearGradient>
+    <radialGradient id="glow" cx="0.82" cy="0.18" r="0.72">
+      <stop offset="0" stop-color="#ffe08a" stop-opacity="0.44" />
+      <stop offset="1" stop-color="#ffe08a" stop-opacity="0" />
+    </radialGradient>
+    <linearGradient id="page" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffffff" stop-opacity="0.94" />
+      <stop offset="1" stop-color="#fff0bd" stop-opacity="0.82" />
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="630" fill="url(#bg)" />
+  <rect width="1200" height="630" fill="url(#glow)" />
+  <g stroke="#ffe9ad" stroke-width="1" stroke-opacity="0.08">
+    <path d="M-160 690 L420 -60" />
+    <path d="M-60 690 L520 -60" />
+    <path d="M40 690 L620 -60" />
+    <path d="M140 690 L720 -60" />
+    <path d="M240 690 L820 -60" />
+    <path d="M340 690 L920 -60" />
+    <path d="M440 690 L1020 -60" />
+    <path d="M540 690 L1120 -60" />
+    <path d="M640 690 L1220 -60" />
+  </g>
+  <g transform="translate(820 118) rotate(6)">
+    <rect width="262" height="346" rx="24" fill="url(#page)" />
+    <rect x="14" y="18" width="234" height="310" rx="14" fill="#fff8e2" fill-opacity="0.55" />
+    <rect x="105" y="10" width="52" height="7" rx="3.5" fill="#7a4a0a" fill-opacity="0.28" />
+    <g fill="none" stroke="#7a4a0a" stroke-opacity="0.6" stroke-width="6" stroke-linecap="round">
+      <circle cx="131" cy="108" r="28" />
+      <path d="M131 56v12M131 148v12M79 108h12M171 108h12M94 71l9 9M159 136l9 9M94 145l9-9M159 80l9-9" />
+    </g>
+    <text x="131" y="220" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="52" font-weight="bold" fill="#7a4a0a" fill-opacity="0.8">22:00</text>
+    <text x="131" y="250" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="11" letter-spacing="2" fill="#7a4a0a" fill-opacity="0.55">LUZ NOCTURNA</text>
+    <rect x="81" y="272" width="100" height="30" rx="15" fill="#7a4a0a" fill-opacity="0.12" />
+    <circle cx="96" cy="287" r="10" fill="#7a4a0a" fill-opacity="0.55" />
+  </g>
+  <g font-family="DejaVu Sans, sans-serif">
+    <rect x="90" y="188" width="128" height="38" rx="19" fill="#ffffff" fill-opacity="0.12" stroke="#ffffff" stroke-opacity="0.28" />
+    <text x="154" y="214" text-anchor="middle" font-size="16" letter-spacing="3" fill="#ffe9ad">GUÍA</text>
+    <text x="90" y="300" font-size="50" font-weight="bold" fill="#ffffff">
+      <tspan x="90" dy="0">Problemas con la luz</tspan>
+      <tspan x="90" dy="62">nocturna en Android</tspan>
+    </text>
+    <text x="90" y="414" font-size="26" fill="#ffe9ad" fill-opacity="0.92">Pantalla amarilla a las 22:00</text>
+    <text x="90" y="500" font-size="19" letter-spacing="4" fill="#ffffff" fill-opacity="0.68">@COSITAS</text>
+  </g>
+</svg>

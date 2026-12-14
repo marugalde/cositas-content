@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#110b2e"/>
+      <stop offset=".55" stop-color="#33216d"/>
+      <stop offset="1" stop-color="#8e5bd1"/>
+    </linearGradient>
+    <radialGradient id="glow" cx=".75" cy=".35" r=".7">
+      <stop offset="0" stop-color="#d8c8ff" stop-opacity=".8"/>
+      <stop offset="1" stop-color="#d8c8ff" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="1200" height="630" fill="url(#bg)"/>
+  <rect width="1200" height="630" fill="url(#glow)"/>
+  <g stroke="#d8c8ff" stroke-opacity=".08" stroke-width="2">
+    <path d="M-50 540 520-30M80 700 710-30M330 700 990-30M680 700 1270 110"/>
+  </g>
+  <g font-family="DejaVu Sans, sans-serif" fill="#fff">
+    <rect x="58" y="174" width="180" height="38" rx="19" fill="#d8c8ff" fill-opacity=".2"/>
+    <text x="148" y="200" text-anchor="middle" font-size="18" font-weight="bold" letter-spacing="3">CATEGORÍA</text>
+    <text x="90" y="304" font-size="70" font-weight="bold">Adobe</text>
+    <text x="90" y="356" font-size="27" fill="#eee7ff">Creatividad, documentos y herramientas visuales</text>
+    <text x="90" y="452" font-size="20" font-weight="bold" letter-spacing="4" fill="#d8c8ff">@COSITAS</text>
+  </g>
+  <g transform="translate(845 126) rotate(8)">
+    <rect x="26" y="28" width="250" height="330" rx="20" fill="#fff" opacity=".18"/>
+    <rect width="250" height="330" rx="20" fill="#fff" opacity=".9"/>
+    <rect x="28" y="28" width="194" height="42" rx="8" fill="#33216d" opacity=".8"/>
+    <circle cx="54" cy="49" r="8" fill="#d8c8ff"/>
+    <rect x="28" y="104" width="194" height="112" rx="12" fill="#d8c8ff" opacity=".55"/>
+    <path d="m52 184 42-46 32 30 30-22 42 46H52Z" fill="#8e5bd1" opacity=".75"/>
+    <g fill="#33216d" opacity=".55">
+      <rect x="28" y="244" width="112" height="12" rx="6"/>
+      <rect x="28" y="272" width="164" height="12" rx="6"/>
+      <rect x="28" y="300" width="84" height="12" rx="6"/>
+    </g>
+  </g>
+</svg>

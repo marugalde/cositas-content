@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#2a0810"/>
+      <stop offset="0.55" stop-color="#6e1521"/>
+      <stop offset="1" stop-color="#b8443a"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.82" cy="0.18" r="0.72">
+      <stop offset="0" stop-color="#ffb199" stop-opacity="0.42"/>
+      <stop offset="1" stop-color="#ffb199" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="page" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffffff" stop-opacity="0.94"/>
+      <stop offset="1" stop-color="#ffd9cf" stop-opacity="0.78"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1200" height="630" fill="url(#bg)"/>
+  <rect width="1200" height="630" fill="url(#glow)"/>
+
+  <g stroke="#ffd9cf" stroke-width="1" stroke-opacity="0.07">
+    <path d="M-160 690 L420 -60"/>
+    <path d="M-60 690 L520 -60"/>
+    <path d="M40 690 L620 -60"/>
+    <path d="M140 690 L720 -60"/>
+    <path d="M240 690 L820 -60"/>
+    <path d="M340 690 L920 -60"/>
+    <path d="M440 690 L1020 -60"/>
+    <path d="M540 690 L1120 -60"/>
+    <path d="M640 690 L1220 -60"/>
+  </g>
+
+  <g transform="translate(820 118) rotate(6)">
+    <rect width="262" height="346" rx="18" fill="url(#page)"/>
+    <path d="M196 0 h48 a18 18 0 0 1 18 18 v52 z" fill="#7a1420" fill-opacity="0.22"/>
+    <rect x="34" y="46" width="120" height="12" rx="6" fill="#7a1420" fill-opacity="0.35"/>
+    <rect x="34" y="76" width="176" height="8" rx="4" fill="#7a1420" fill-opacity="0.22"/>
+    <rect x="34" y="96" width="150" height="8" rx="4" fill="#7a1420" fill-opacity="0.22"/>
+    <rect x="34" y="116" width="166" height="8" rx="4" fill="#7a1420" fill-opacity="0.22"/>
+    <text x="131" y="238" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="68" font-weight="bold" fill="#7a1420" fill-opacity="0.78">PDF</text>
+    <rect x="34" y="286" width="194" height="8" rx="4" fill="#7a1420" fill-opacity="0.2"/>
+    <rect x="34" y="306" width="132" height="8" rx="4" fill="#7a1420" fill-opacity="0.2"/>
+  </g>
+
+  <g font-family="DejaVu Sans, sans-serif">
+    <rect x="90" y="188" width="128" height="38" rx="19" fill="#ffffff" fill-opacity="0.12" stroke="#ffffff" stroke-opacity="0.28"/>
+    <text x="154" y="214" text-anchor="middle" font-size="16" letter-spacing="3" fill="#ffd9cf">GUÍA</text>
+
+    <text x="90" y="304" font-size="60" font-weight="bold" fill="#ffffff">Adobe Acrobat Pro</text>
+    <text x="90" y="356" font-size="26" fill="#ffd9cf" fill-opacity="0.92">Documentos, firmas y flujos de trabajo</text>
+    <text x="90" y="452" font-size="19" letter-spacing="4" fill="#ffffff" fill-opacity="0.68">@COSITAS</text>
+  </g>
+</svg>
