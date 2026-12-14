@@ -1,18 +1,19 @@
 # @Cositas content
 
-Editorial content and artwork consumed by the Astro site. Render syncs this
-repository before building the app.
+Contenido editorial y material gráfico utilizado por el sitio Astro.
+El proceso de sincronización (Render) sincroniza este repositorio antes de compilar la aplicación.
 
-## Layout
+## Estructura
 
-- `docs/` — Starlight pages, including the home page and editorial categories.
-- `categories.json` — category cards and social metadata.
-- `public/images/guias/` — published WebP covers.
-- `artwork/` — editable SVG sources for those covers.
+- `docs/` — páginas de Starlight, incluida la página de inicio y las categorías editoriales.
+- `categories.json` — tarjetas de categorías y metadatos para redes sociales.
+- `public/images/guias/` — imágenes de portada WebP publicadas.
+- `artwork/` — archivos SVG originales y editables de esas portadas.
 
-Keep the `ejemplo` category out of this repository; it is maintained by the app.
-The sync maps these paths to `src/content/docs`, `src/data/categories.json`,
-`public/images/guias/` and `artwork/`.
+Mantén la categoría `ejemplo` fuera de este repositorio; esta categoría es gestionada por la aplicación.
 
-Category `image` values in `categories.json` and `cover` values in MDX frontmatter
-must point to files under `public/images/guias/`.
+La sincronización asigna estas rutas a `src/content/docs`, `src/data/categories.json`,
+`public/images/guias/` y `artwork/`.
+
+Los valores `image` de las categorías en `categories.json` y los valores `cover` del frontmatter de MDX
+deben apuntar a archivos ubicados dentro de `public/images/guias/`.
