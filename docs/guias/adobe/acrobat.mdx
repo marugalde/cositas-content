@@ -8,23 +8,22 @@ tableOfContents: false
 pagination: false
 ---
 
-import PillButton from '@components/PillButton.astro'
+import { Tabs, TabItem, Steps, LinkButton } from '@astrojs/starlight/components'
 
 ## Descargar Adobe Acrobat Pro
 
 Descarga el siguiente archivo ISO
 
+<div style="display: flex; justify-content: center;">
+  <LinkButton href="https://tourl.short.gy/adobe-acrobat">
+    Descargar ISO
+  </LinkButton>
+</div>
 <img
   src="/img/posts/acrobat/meganz.webp"
   title="Archivo ISO"
   alt="Archivo ISO"
   fetchpriority="high"
-/>
-
-<PillButton
-  label="Descargar ISO"
-  href="https://tourl.short.gy/adobe-acrobat"
-  centered
 />
 
 ### Pasos previos recomendados
@@ -152,3 +151,4 @@ Abre la aplicación **"Adoble Acrobat"**
   alt="Establecer Predeterminado"
   loading="lazy"
 />
+

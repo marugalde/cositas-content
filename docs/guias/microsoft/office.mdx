@@ -8,22 +8,20 @@ tableOfContents: false
 pagination: false
 ---
 
-import { Tabs, TabItem } from '@astrojs/starlight/components'
-import PillButton from '@components/PillButton.astro'
+import { Tabs, TabItem, Steps, LinkButton } from '@astrojs/starlight/components'
 
 ## Descargar Microsoft Office
 
 Descarga el siguiente archivo ISO
 
+<div style="display: flex; justify-content: center;">
+  <LinkButton href="https://tourl.short.gy/office">Descargar ISO</LinkButton>
+</div>
+
 <img
   src="/images/guias/microsoft/office/meganz.webp"
   alt="Archivo ISO"
   fetchpriority="high"
-/>
-<PillButton
-  label="Descargar ISO"
-  href="https://tourl.short.gy/office"
-  centered
 />
 
 ## Instalar Microsoft Office
@@ -47,11 +45,19 @@ Haz doble click en el archivo **"Office Tool Plus.exe"**
 
 Pulsa en **Sí** para comenzar la instalación
 
-<img src="/images/guias/microsoft/office/confirmar.webp" alt="Confirmar" loading="lazy" />
+<img
+  src="/images/guias/microsoft/office/confirmar.webp"
+  alt="Confirmar"
+  loading="lazy"
+/>
 
 Espera unos minutos a que termine la instalación y sigue leyendo para activarlo.
 
-<img src="/images/guias/microsoft/office/progreso.webp" alt="Progreso" loading="lazy" />
+<img
+  src="/images/guias/microsoft/office/progreso.webp"
+  alt="Progreso"
+  loading="lazy"
+/>
 Una vez termina la instalación, puedes cerrar todas las ventanas que se
 abrireron.
 
@@ -67,34 +73,39 @@ abrireron.
 
 <Tabs>
 <TabItem label="Método 1: PowerShell (Recomendado)">
+<Steps>
 
-Haga clic con el botón derecho en el menú de inicio de Windows y seleccione
-**Windows PowerShell (Administrador)** o **Terminal (Administrador)**
-Copia y pega el siguiente código y presiona enter
+1. Haga clic con el botón derecho en el menú de inicio de Windows y seleccione
+   **Windows PowerShell (Administrador)** o **Terminal (Administrador)**
+2. Copia y pega el siguiente código y presiona enter
+
+</Steps>
 
 ```powershell
 irm https://get.activated.win | iex
 ```
 
-<img src="/images/guias/microsoft/office/irm.webp" alt="Terminal" loading="lazy" />
+<img
+  src="/images/guias/microsoft/office/irm.webp"
+  alt="Terminal"
+  loading="lazy"
+/>
 
 </TabItem>
 <TabItem label="Método 2: Tradicional (sin conexión)">
-
-- Descarga el **[siguiente archivo](https://github.com/massgravel/Microsoft-Activation-Scripts/archive/refs/heads/master.zip)**.
-- Extrae el contenido del archivo que has descargado
-- Entra en **Microsoft-Activation-Scripts-master** y verás la carpeta **MAS** y
-- dentro de esta encontrarás **All-In-One-Version-KL**
-- Dentro de la carpeta **"All-In-One-Version-KL"** econtrarás un archivo llamado
-- **MAS_AIO.cmd**.
-- Haz clic derecho en el archivo llamado **MAS_AIO.cmd** y pulsa "**Ejecutar como administrador**"
+<Steps>
+1. Descarga el **[siguiente archivo](https://github.com/massgravel/Microsoft-Activation-Scripts/archive/refs/heads/master.zip)**.
+2. Extrae el contenido del archivo que has descargado
+3. Entra en **Microsoft-Activation-Scripts-master** y verás la carpeta **MAS** y dentro de esta encontrarás **All-In-One-Version-KL**
+4. Dentro de la carpeta **"All-In-One-Version-KL"** econtrarás un archivo llamado **MAS_AIO.cmd**.
+5. Haz clic derecho en el archivo llamado **MAS_AIO.cmd** y pulsa "**Ejecutar como administrador**"
+</Steps>
 
 <img
   src="/images/guias/microsoft/office/mas-aio-cmd.webp"
   alt="MAS_AIO.cmd"
   loading="lazy"
 />
-
 </TabItem>
 </Tabs>
 
@@ -102,7 +113,11 @@ Independientemente del métoddo escogido, si has seguido bien los pasos, deberí
 
 - Pulsa el botón número 2
 
-<img src="/images/guias/microsoft/office/ohook.webp" alt="Pulsa 2" loading="lazy" />
+<img
+  src="/images/guias/microsoft/office/ohook.webp"
+  alt="Pulsa 2"
+  loading="lazy"
+/>
 
 - Pulsa el botón número 1
 
@@ -136,7 +151,11 @@ Si todo ha ido bien, debería aparecer el mensaje **"Office is permanently activ
 - Pulsa aceptar en las ventanas que aparezcan
 - En la parte izquierda abajo , haz clic en **"Cuenta"**
 
-<img src="/images/guias/microsoft/office/excel.webp" alt="Excel" loading="lazy" />
+<img
+  src="/images/guias/microsoft/office/excel.webp"
+  alt="Excel"
+  loading="lazy"
+/>
 
 Comprueba que arriba, en la parte derecha pone "**Producto de suscripción**"
 
