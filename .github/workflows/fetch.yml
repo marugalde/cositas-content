@@ -1,0 +1,48 @@
+name: Fetch Data and Format Docs
+
+on:
+  schedule:
+    # Se ejecuta 3 veces al día (00:00, 08:00 y 16:00 UTC)
+    - cron: '0 0,8,16 * * *'
+  # Permite ejecutarlo manualmente desde la pestaña "Actions" en GitHub
+  workflow_dispatch:
+
+permissions:
+  # Necesario para poder hacer push al repositorio
+  contents: write
+
+jobs:
+  update-and-push:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v7
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v7
+        with:
+          node-version: '24'
+
+      # Descomenta las siguientes líneas si ./fetch.js o prettier requieren instalar node_modules
+      # - name: Install dependencies
+      #   run: npm ci
+
+      - name: Run fetch script
+        run: node ./fetch.js
+
+      - name: Format docs with Prettier
+        run: npx prettier docs --write
+
+      - name: Commit and push changes
+        run: |
+          git config --local user.email "github-actions[bot]@https://github.com"
+          git config --local user.name "github-actions[bot]"
+          git add docs/
+          # Hace commit y push solo si hay cambios nuevos para evitar errores
+          if ! git diff --staged --quiet; then
+            git commit -m "chore: update and format docs"
+            git push
+          else
+            echo "No hay cambios para commitear."
+          fi
