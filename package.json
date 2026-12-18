@@ -1,0 +1,28 @@
+{
+  "name": "cositas-content",
+  "version": "1.0.0",
+  "description": "Contenido editorial y material gráfico utilizado por el sitio Astro. El proceso de sincronización (Render) sincroniza este repositorio antes de compilar la aplicación.",
+  "homepage": "https://github.com/marugalde/cositas-content#readme",
+  "bugs": {
+    "url": "https://github.com/marugalde/cositas-content/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/marugalde/cositas-content.git"
+  },
+  "license": "ISC",
+  "author": "",
+  "type": "module",
+  "main": "scripts/fetch.js",
+  "directories": {
+    "doc": "docs"
+  },
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "devDependencies": {
+    "dotenv": "^18.0.10",
+    "prettier": "^3.10.3",
+    "sharp": "^0.35.6"
+  }
+}

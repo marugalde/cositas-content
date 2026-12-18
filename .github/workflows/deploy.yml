@@ -1,0 +1,15 @@
+name: Trigger Deploy
+
+on:
+  push:
+    paths:
+      - 'docs/**'
+      - 'public/**'
+      - 'artwork/**'
+
+jobs:
+  notify:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Trigger Deploy
+        run: curl -f -X POST "${{ secrets.RENDER_DEPLOY_HOOK }}"
